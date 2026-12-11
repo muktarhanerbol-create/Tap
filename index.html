@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>4 ПВТ-23-1 | Тапсырмалар</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f6fc;
+  color: #24344d;
+}
+
+header {
+  background: #185abd;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+header h1 {
+  font-size: 32px;
+  margin: 0 0 10px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 15px;
+}
+
+h2 {
+  color: #185abd;
+}
+
+.task {
+  background: white;
+  padding: 18px;
+  margin: 15px 0;
+  border-radius: 12px;
+  border: 1px solid #d9e5f5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  box-shadow: 0 3px 8px #00000008;
+}
+
+.task-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.word-icon {
+  background: #e5efff;
+  color: #185abd;
+  padding: 15px;
+  border-radius: 9px;
+  font-weight: bold;
+}
+
+.task h3 {
+  margin: 0;
+}
+
+.task small {
+  color: #777;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+}
+
+button, .download {
+  background: #185abd;
+  color: white;
+  border: none;
+  padding: 12px 17px;
+  border-radius: 7px;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.download {
+  background: #e5efff;
+  color: #185abd;
+}
+
+button:hover, .download:hover {
+  opacity: 0.8;
+}
+
+.empty {
+  background: white;
+  padding: 30px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #777;
+}
+
+@media(max-width:600px) {
+  .task {
+    align-items: flex-start;
+  }
+
+  .buttons {
+    width: 100%;
+  }
+
+  .buttons a {
+    flex: 1;
+    text-align: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>4 ПВТ-23-1</h1>
+  <p>Топ тапсырмаларының электрондық жинағы</p>
+</header>
+
+<div class="container">
+
+<h2>📚 Барлық тапсырмалар</h2>
+
+<div id="tasks">
+
+  <!-- 1-тапсырма -->
+  <div class="task">
+    <div class="task-info">
+      <div class="word-icon">W</div>
+      <div>
+        <h3>1-тапсырма</h3>
+        <small>Microsoft Word құжаты</small>
+      </div>
+    </div>
+
+    <div class="buttons">
+      <a class="download" href="documents/task1.docx" target="_blank">
+        Word ашу
+      </a>
+      <a class="download" href="documents/task1.docx" download>
+        Жүктеу
+      </a>
+    </div>
+  </div>
+
+  <!-- 2-тапсырма -->
+  <div class="task">
+    <div class="task-info">
+      <div class="word-icon">W</div>
+      <div>
+        <h3>2-тапсырма</h3>
+        <small>Microsoft Word құжаты</small>
+      </div>
+    </div>
+
+    <div class="buttons">
+      <a class="download" href="documents/task2.docx" target="_blank">
+        Word ашу
+      </a>
+      <a class="download" href="documents/task2.docx" download>
+        Жүктеу
+      </a>
+    </div>
+  </div>
+
+  <!-- 3-тапсырма -->
+  <div class="task">
+    <div class="task-info">
+      <div class="word-icon">W</div>
+      <div>
+        <h3>3-тапсырма</h3>
+        <small>Microsoft Word құжаты</small>
+      </div>
+    </div>
+
+    <div class="buttons">
+      <a class="download" href="documents/task3.docx" target="_blank">
+        Word ашу
+      </a>
+      <a class="download" href="documents/task3.docx" download>
+        Жүктеу
+      </a>
+    </div>
+  </div>
+
+</div>
+
+</div>
+
+<footer>
+  © 2026 | 4 ПВТ-23-1
+</footer>
+
+</body>
+</html>
