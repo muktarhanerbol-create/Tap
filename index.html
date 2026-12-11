@@ -4,129 +4,147 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>4 ПВТ-23-1 | Тапсырмалар</title>
 
 <style>
 * {
-  box-sizing: border-box;
+    box-sizing: border-box;
 }
 
 body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f2f6fc;
-  color: #24344d;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f6fc;
+    color: #24344d;
 }
 
+/* Жоғарғы бөлім */
 header {
-  background: #185abd;
-  color: white;
-  text-align: center;
-  padding: 35px 15px;
+    background: #185abd;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
 }
 
 header h1 {
-  font-size: 32px;
-  margin: 0 0 10px;
+    font-size: 32px;
+    margin: 0 0 10px;
 }
 
+header p {
+    margin: 0;
+    font-size: 15px;
+}
+
+/* Негізгі бөлім */
 .container {
-  max-width: 900px;
-  margin: 30px auto;
-  padding: 15px;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 15px;
 }
 
 h2 {
-  color: #185abd;
+    color: #185abd;
+    margin-bottom: 20px;
 }
 
+/* Оқушы карточкасы */
 .task {
-  background: white;
-  padding: 18px;
-  margin: 15px 0;
-  border-radius: 12px;
-  border: 1px solid #d9e5f5;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  flex-wrap: wrap;
-  box-shadow: 0 3px 8px #00000008;
+    background: white;
+    padding: 20px;
+    margin-bottom: 16px;
+    border-radius: 12px;
+    border: 1px solid #d9e5f5;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.04);
 }
 
-.task-info {
-  display: flex;
-  align-items: center;
-  gap: 12px;
+.student-name {
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.task-title {
+    color: #185abd;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.file-name {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f2f6fc;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 14px;
+    overflow-wrap: anywhere;
 }
 
 .word-icon {
-  background: #e5efff;
-  color: #185abd;
-  padding: 15px;
-  border-radius: 9px;
-  font-weight: bold;
+    background: #185abd;
+    color: white;
+    padding: 9px 12px;
+    border-radius: 6px;
+    font-weight: bold;
 }
 
-.task h3 {
-  margin: 0;
-}
-
-.task small {
-  color: #777;
-}
-
+/* Батырмалар */
 .buttons {
-  display: flex;
-  gap: 8px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
 }
 
-button, .download {
-  background: #185abd;
-  color: white;
-  border: none;
-  padding: 12px 17px;
-  border-radius: 7px;
-  cursor: pointer;
-  text-decoration: none;
-  font-size: 14px;
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: #185abd;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.2s;
+    border: 1px solid #185abd;
 }
 
-.download {
-  background: #e5efff;
-  color: #185abd;
+.btn:hover {
+    background: #10458f;
+    transform: translateY(-2px);
 }
 
-button:hover, .download:hover {
-  opacity: 0.8;
-}
-
-.empty {
-  background: white;
-  padding: 30px;
-  text-align: center;
-  border-radius: 12px;
-}
-
+/* Төменгі бөлім */
 footer {
-  text-align: center;
-  padding: 25px;
-  color: #777;
+    text-align: center;
+    padding: 25px;
+    color: #777;
+    font-size: 13px;
 }
 
-@media(max-width:600px) {
-  .task {
-    align-items: flex-start;
-  }
+/* Телефонға бейімдеу */
+@media(max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
 
-  .buttons {
-    width: 100%;
-  }
+    .task {
+        padding: 16px;
+    }
 
-  .buttons a {
-    flex: 1;
-    text-align: center;
-  }
+    .buttons {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
 }
 </style>
 </head>
@@ -134,82 +152,193 @@ footer {
 <body>
 
 <header>
-  <h1>4 ПВТ-23-1</h1>
-  <p>Топ тапсырмаларының электрондық жинағы</p>
+    <h1>4 ПВТ-23-1</h1>
+    <p>Топ тапсырмаларының электрондық жинағы</p>
 </header>
 
 <div class="container">
 
-<h2>📚 Барлық тапсырмалар</h2>
+    <h2>📚 Оқушылардың тапсырмалары</h2>
 
-<div id="tasks">
+    <!-- 1-ОҚУШЫ -->
+    <div class="task">
 
-  <!-- 1-тапсырма -->
-  <div class="task">
-    <div class="task-info">
-      <div class="word-icon">W</div>
-      <div>
-        <h3>1-тапсырма</h3>
-        <small>Microsoft Word құжаты</small>
-      </div>
+        <div class="student-name">
+            👤 Ербол Мұқтархан
+        </div>
+
+        <div class="task-title">
+            Тапсырма: Құпиясөзі бар қауіпсіздік жүйесі. Пернетақтадан енгізілген PIN кодты тексеріңіз. Үш рет қате енгізілсе, дабыл қосылып, жүйе 30 секундқа бұғатталсын. Дұрыс код енгізілгенде сервомотор құлыпты ашсын. Құпиясөзді өзгерту мүмкіндігін қосу.
+        </div>
+
+        <div class="Ербол.docx">
+            <span class="word-icon">W</span>
+            Ербол.docx
+        </div>
+
+        <div class="buttons">
+
+            <a class="btn"
+               href="Ербол.docx"
+               target="_blank">
+                📄 Word ашу
+            </a>
+
+            <a class="btn"
+               href="Ербол.docx"
+               download>
+                ⬇ Жүктеу
+            </a>
+
+        </div>
+
     </div>
 
-    <div class="buttons">
-      <a class="download" href="documents/task1.docx" target="_blank">
-        Word ашу
-      </a>
-      <a class="download" href="documents/task1.docx" download>
-        Жүктеу
-      </a>
-    </div>
-  </div>
 
-  <!-- 2-тапсырма -->
-  <div class="task">
-    <div class="task-info">
-      <div class="word-icon">W</div>
-      <div>
-        <h3>2-тапсырма</h3>
-        <small>Microsoft Word құжаты</small>
-      </div>
-    </div>
+    <!-- 2-ОҚУШЫ -->
+    <div class="task">
 
-    <div class="buttons">
-      <a class="download" href="documents/task2.docx" target="_blank">
-        Word ашу
-      </a>
-      <a class="download" href="documents/task2.docx" download>
-        Жүктеу
-      </a>
-    </div>
-  </div>
+        <div class="student-name">
+            👤Мынжасар Бақтияр
+        </div>
 
-  <!-- 3-тапсырма -->
-  <div class="task">
-    <div class="task-info">
-      <div class="word-icon">W</div>
-      <div>
-        <h3>3-тапсырма</h3>
-        <small>Microsoft Word құжаты</small>
-      </div>
+        <div class="task-title">
+            Тапсырма: Температураға байланысты сервожетекті басқару
+
+        </div>
+
+        <div class="Бақтияр.docx">
+            <span class="word-icon">W</span>
+            2.docx
+        </div>
+
+        <div class="buttons">
+
+            <a class="btn"
+               href="Бақтияр.docx"
+               target="_blank">
+                📄 Word ашу
+            </a>
+
+            <a class="btn"
+               href="Бақтияр.docx"
+               download>
+                ⬇ Жүктеу
+            </a>
+
+        </div>
+
     </div>
 
-    <div class="buttons">
-      <a class="download" href="documents/task3.docx" target="_blank">
-        Word ашу
-      </a>
-      <a class="download" href="documents/task3.docx" download>
-        Жүктеу
-      </a>
-    </div>
-  </div>
+    <!-- 3-ОҚУШЫ -->
+    <div class="task">
 
-</div>
+        <div class="student-name">
+            👤 Төлеш Аруна
+        </div>
+
+        <div class="task-title">
+            Тапсырма: Температураға байланысты сервожетекті басқару
+
+        </div>
+
+        <div class="Аруна.docx">
+            <span class="word-icon">W</span>
+            2.docx
+        </div>
+
+        <div class="buttons">
+
+            <a class="btn"
+               href="Аруна.docx"
+               target="_blank">
+                📄 Word ашу
+            </a>
+
+            <a class="btn"
+               href="Аруна.docx"
+               download>
+                ⬇ Жүктеу
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- 4-ОҚУШЫ -->
+    <div class="task">
+
+        <div class="student-name">
+            👤Ералы Рахат
+        </div>
+
+        <div class="task-title">
+            Тапсырма: Температураға байланысты сервожетекті басқару
+
+        </div>
+
+        <div class="Рахат.docx">
+            <span class="word-icon">W</span>
+            2.docx
+        </div>
+
+        <div class="buttons">
+
+            <a class="btn"
+               href="Рахат.docx"
+               target="_blank">
+                📄 Word ашу
+            </a>
+
+            <a class="btn"
+               href="Рахат.docx"
+               download>
+                ⬇ Жүктеу
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- 5-ОҚУШЫ -->
+    <div class="task">
+
+        <div class="student-name">
+            👤Әлібек Ерболат
+        </div>
+
+        <div class="task-title">
+            Тапсырма: Температураға байланысты сервожетекті басқару
+
+        </div>
+
+        <div class="Ерболат.docx">
+            <span class="word-icon">W</span>
+            2.docx
+        </div>
+
+        <div class="buttons">
+
+            <a class="btn"
+               href="Ерболат.docx"
+               target="_blank">
+                📄 Word ашу
+            </a>
+
+            <a class="btn"
+               href="Ерболат.docx"
+               download>
+                ⬇ Жүктеу
+            </a>
+
+        </div>
+
+    </div>
 
 </div>
 
 <footer>
-  © 2026 | 4 ПВТ-23-1
+    © 2026 | 4 ПВТ-23-1
 </footer>
 
 </body>
